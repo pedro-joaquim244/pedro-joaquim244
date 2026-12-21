@@ -57,5 +57,7 @@ Sempre buscando aprender algo novo.
 <h2 align="center">📈 Activity Graph</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pedro-joaquim244&amp;theme=github-compact&amp;hide_border=true" width="100%" alt="Gráfico de atividade de Pedro Joaquim" />
+  <img src="./assets/activity-graph.svg" width="100%" alt="Gráfico de atividade de Pedro Joaquim" />
 </p>
+
+<p align="center"><sub>De 22/11 a 21/12/2026 · Registro das contribuições exibidas no GitHub em 21/12/2026.</sub></p>
