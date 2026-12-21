@@ -1,31 +1,61 @@
-<a href="https://esawebb.org/images/weic2427a/"><img src="https://cdn.esawebb.org/archives/images/screen/weic2427a.jpg" alt="Galáxia do Sombrero fotografada pelo James Webb" width="100%"></a>
-<sub>Imagem: <a href="https://esawebb.org/images/weic2427a/">NASA, ESA, CSA, STScI</a></sub>
+<p align="center">
+  <img src="./assets/connection.png" width="100%" alt="Arte monocromática de duas mãos se encontrando em um terminal" />
+</p>
 
-# Opa, eu sou o Pedro Joaquim! 👋
+<h1 align="center">Hi 👋, I'm Pedro Joaquim</h1>
 
-Sou técnico em Desenvolvimento de Sistemas. Gosto de desenvolver aplicações web e mobile, trabalhar com APIs e aprender coisas novas na prática.
+<h3 align="center">Técnico em Desenvolvimento de Sistemas</h3>
 
-Atualmente estou me aprofundando no desenvolvimento full stack e começando a explorar o mundo open source. Ainda tenho muito a aprender e sigo em constante evolução.
+<p align="center"><code>Always learning. Always building.</code></p>
 
-### Tecnologias
+<p align="center">Desenvolvimento web, mobile e sistemas.</p>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+---
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<h2 align="center">🚀 About Me</h2>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+<img align="right" width="40%" src="./assets/astronaut.png" alt="Astronauta em pixel art" />
 
-### Alguns projetos que estão no ar
+Sou o **Pedro Joaquim**, técnico em Desenvolvimento de Sistemas.
 
-- [Jaqueline Perollio](https://psijaquelineperollio.com.br/)
-- [Camila Mendonça](https://psicamilamendonca.com.br/)
-- [Doação Solidária](https://pedro-joaquim244.github.io/SITE-DOA-O-SOLIDARIA/)
+Gosto de programar e aprender na prática, principalmente desenvolvendo aplicações web, mobile e APIs.
+
+Atualmente estou focado em evoluir como desenvolvedor full stack, melhorar meu código e participar de projetos open source.
+
+Sempre buscando aprender algo novo.
+
+<br clear="both" />
+
+<h2 align="center">🤝 Connect</h2>
+
+<p align="center">
+  <a href="https://github.com/pedro-joaquim244"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" /></a>
+</p>
+
+<h2 align="center">💻 Tech Stack</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,nodejs,mysql,git,github,vscode,vercel&amp;theme=dark&amp;perline=6" alt="HTML, CSS, JavaScript, React, Vite, Node.js, MySQL, Git, GitHub, VS Code e Vercel" />
+</p>
+
+<p align="center">React Native · Expo · REST APIs</p>
+
+<h2 align="center">🌐 Projetos online</h2>
+
+<p align="center">
+  <a href="https://psijaquelineperollio.com.br/">Jaqueline Perollio</a> ·
+  <a href="https://psicamilamendonca.com.br/">Camila Mendonça</a> ·
+  <a href="https://pedro-joaquim244.github.io/SITE-DOA-O-SOLIDARIA/">Doação Solidária</a>
+</p>
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=pedro-joaquim244&amp;theme=github-dark-blue&amp;hide_border=true" width="85%" alt="Estatísticas de contribuições e sequência de Pedro Joaquim" />
+</p>
+
+<h2 align="center">📈 Activity Graph</h2>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pedro-joaquim244&amp;theme=github-compact&amp;hide_border=true" width="100%" alt="Gráfico de atividade de Pedro Joaquim" />
+</p>
