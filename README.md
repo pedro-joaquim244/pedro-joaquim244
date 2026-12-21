@@ -44,8 +44,7 @@ Sempre buscando aprender algo novo.
 
 <p align="center">
   <a href="https://psijaquelineperollio.com.br/">Jaqueline Perollio</a> ·
-  <a href="https://psicamilamendonca.com.br/">Camila Mendonça</a> ·
-  <a href="https://pedro-joaquim244.github.io/SITE-DOA-O-SOLIDARIA/">Doação Solidária</a>
+  <a href="https://psicamilamendonca.com.br/">Camila Mendonça</a>
 </p>
 
 <h2 align="center">📊 GitHub Stats</h2>
