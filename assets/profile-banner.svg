@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Pedro Joaquim — Técnico em Desenvolvimento de Sistemas</title>
+  <desc id="desc">Banner de perfil profissional em azul escuro, com formas geométricas e símbolo de código.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101C32"/><stop offset="1" stop-color="#0D1424"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#62D8FE"/><stop offset="1" stop-color="#6585FF"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8AABFF" stroke-opacity=".08"/></pattern>
+    <clipPath id="clip"><rect width="1200" height="280" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <rect width="1200" height="280" fill="url(#grid)"/>
+    <circle cx="1065" cy="140" r="235" fill="#365CFF" opacity=".05"/>
+    <circle cx="1065" cy="140" r="170" fill="none" stroke="#6D9DFF" stroke-opacity=".13"/>
+    <circle cx="1065" cy="140" r="205" fill="none" stroke="#6D9DFF" stroke-opacity=".08"/>
+    <path d="M62 56h42" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+    <text x="62" y="100" fill="#8CA9CF" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="19" letter-spacing="3">DESENVOLVIMENTO DE SOFTWARE</text>
+    <text x="58" y="167" fill="#F5F8FF" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="-2">Pedro Joaquim</text>
+    <text x="62" y="207" fill="#B9CBE4" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="500">Técnico em Desenvolvimento de Sistemas</text>
+    <text x="62" y="243" fill="#75C8FF" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="500">Web · Mobile · Back-end</text>
+    <g transform="translate(891 50)">
+      <rect x="0" y="0" width="244" height="180" rx="20" fill="#14233B" stroke="#446386" stroke-width="1.5"/>
+      <path d="M0 39h244" stroke="#446386" stroke-width="1"/>
+      <circle cx="23" cy="20" r="4.5" fill="#72A5D8"/><circle cx="38" cy="20" r="4.5" fill="#72A5D8" opacity=".6"/><circle cx="53" cy="20" r="4.5" fill="#72A5D8" opacity=".35"/>
+      <path d="m84 78-30 30 30 30m76-60 30 30-30 30M139 66l-34 84" fill="none" stroke="url(#accent)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M83 161h78" stroke="#48627F" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+  <rect x=".8" y=".8" width="1198.4" height="278.4" rx="21" fill="none" stroke="#5B83B3" stroke-opacity=".55" stroke-width="1.6"/>
+</svg>
