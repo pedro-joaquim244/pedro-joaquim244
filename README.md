@@ -35,7 +35,7 @@ Sempre buscando aprender algo novo.
 <h2 align="center">Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,mysql,git,github,vscode,vercel&amp;theme=dark&amp;perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Node.js, MySQL, Git, GitHub, VS Code e Vercel" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,mysql,docker,git,github,vscode,vercel&amp;theme=dark&amp;perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Node.js, MySQL, Docker, Git, GitHub, VS Code e Vercel" />
 </p>
 
 <p align="center">React Native · Expo · REST APIs</p>
@@ -49,7 +49,7 @@ Sempre buscando aprender algo novo.
 
 <h2 align="center">Contribuições Open Source</h2>
 
-Contribuições em projetos de outros desenvolvedores, com foco em frontend, backend, acessibilidade e testes automatizados.
+Contribuições em projetos de outros desenvolvedores, com foco em frontend, backend, acessibilidade, Docker e testes automatizados.
 
 | Projeto | Contribuição | Status |
 | :--- | :--- | :--- |
@@ -57,12 +57,14 @@ Contribuições em projetos de outros desenvolvedores, com foco em frontend, bac
 | [Piou Vision](https://github.com/vampIgor/piou-vision) | [#13](https://github.com/vampIgor/piou-vision/pull/13) · Instruções de envio de imagens adaptadas a dispositivos móveis | Merged |
 | [Piou Vision](https://github.com/vampIgor/piou-vision) | [#15](https://github.com/vampIgor/piou-vision/pull/15) · Internacionalização (i18n) e interface em inglês com React | Merged |
 | [Monitor SEFAZ](https://github.com/felipesauer/monitor-sefaz) | [#309](https://github.com/felipesauer/monitor-sefaz/pull/309) · Correção do tratamento de certificados digitais A1 na API com TypeScript e testes automatizados | Merged |
+| [Monitor SEFAZ](https://github.com/felipesauer/monitor-sefaz) | [#314](https://github.com/felipesauer/monitor-sefaz/pull/314) · Correção das dependências do monorepo no Docker, versão do pnpm e integração do dashboard com a API local | Merged |
+| [Segue Mixer](https://github.com/clean09/segue-mixer) | [#19](https://github.com/clean09/segue-mixer/pull/19) · Correção das mensagens de erro para áudios curtos e arquivos inválidos com JavaScript e validação no navegador | Merged |
 
 <p align="center">
   <a href="https://github.com/pulls?q=is%3Apr+author%3Apedro-joaquim244">Ver todas as minhas Pull Requests</a>
 </p>
 
-<p align="center"><sub>Status conferidos em 21/12/2026.</sub></p>
+<p align="center"><sub>Status conferidos em 22/12/2026.</sub></p>
 
 <h2 align="center">GitHub Stats</h2>
 
