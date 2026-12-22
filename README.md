@@ -2,7 +2,7 @@
   <img src="./assets/connection.png" width="100%" alt="Arte monocromática de duas mãos se encontrando em um terminal" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Pedro Joaquim</h1>
+<h1 align="center">Hi, I'm Pedro Joaquim</h1>
 
 <h3 align="center">Técnico em Desenvolvimento de Sistemas</h3>
 
@@ -12,7 +12,7 @@
 
 ---
 
-<h2 align="center">🚀 About Me</h2>
+<h2 align="center">About Me</h2>
 
 <img align="right" width="40%" src="./assets/astronaut.png" alt="Astronauta em pixel art" />
 
@@ -26,13 +26,13 @@ Sempre buscando aprender algo novo.
 
 <br clear="both" />
 
-<h2 align="center">🤝 Connect</h2>
+<h2 align="center">Connect</h2>
 
 <p align="center">
   <a href="https://github.com/pedro-joaquim244"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" /></a>
 </p>
 
-<h2 align="center">💻 Tech Stack</h2>
+<h2 align="center">Tech Stack</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,mysql,git,github,vscode,vercel&amp;theme=dark&amp;perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Node.js, MySQL, Git, GitHub, VS Code e Vercel" />
@@ -40,22 +40,22 @@ Sempre buscando aprender algo novo.
 
 <p align="center">React Native · Expo · REST APIs</p>
 
-<h2 align="center">🌐 Projetos online</h2>
+<h2 align="center">Projetos online</h2>
 
 <p align="center">
   <a href="https://psijaquelineperollio.com.br/">Jaqueline Perollio</a> ·
   <a href="https://psicamilamendonca.com.br/">Camila Mendonça</a>
 </p>
 
-<h2 align="center">🌍 Contribuições Open Source</h2>
+<h2 align="center">Contribuições Open Source</h2>
 
 Contribuições em projetos de outros desenvolvedores, com foco em frontend, backend, acessibilidade e testes automatizados.
 
 | Projeto | Contribuição | Status |
 | :--- | :--- | :--- |
-| [BluePrint](https://github.com/7-Blocks/BluePrint) | [#46](https://github.com/7-Blocks/BluePrint/pull/46) · Redesign responsivo e acessível do rodapé com Next.js e TypeScript | ✅ Merged |
-| [Piou Vision](https://github.com/vampIgor/piou-vision) | [#13](https://github.com/vampIgor/piou-vision/pull/13) · Instruções de envio de imagens adaptadas a dispositivos móveis | ✅ Merged |
-| [Piou Vision](https://github.com/vampIgor/piou-vision) | [#15](https://github.com/vampIgor/piou-vision/pull/15) · Internacionalização (i18n) e interface em inglês com React | ✅ Merged |
+| [BluePrint](https://github.com/7-Blocks/BluePrint) | [#46](https://github.com/7-Blocks/BluePrint/pull/46) · Redesign responsivo e acessível do rodapé com Next.js e TypeScript | Merged |
+| [Piou Vision](https://github.com/vampIgor/piou-vision) | [#13](https://github.com/vampIgor/piou-vision/pull/13) · Instruções de envio de imagens adaptadas a dispositivos móveis | Merged |
+| [Piou Vision](https://github.com/vampIgor/piou-vision) | [#15](https://github.com/vampIgor/piou-vision/pull/15) · Internacionalização (i18n) e interface em inglês com React | Merged |
 
 <p align="center">
   <a href="https://github.com/pulls?q=is%3Apr+author%3Apedro-joaquim244">Ver todas as minhas Pull Requests</a>
@@ -63,13 +63,13 @@ Contribuições em projetos de outros desenvolvedores, com foco em frontend, bac
 
 <p align="center"><sub>Status conferidos em 21/12/2026.</sub></p>
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">GitHub Stats</h2>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=pedro-joaquim244&amp;theme=github-dark-blue&amp;hide_border=true" width="85%" alt="Estatísticas de contribuições e sequência de Pedro Joaquim" />
 </p>
 
-<h2 align="center">📈 Activity Graph</h2>
+<h2 align="center">Activity Graph</h2>
 
 <p align="center">
   <img src="./assets/activity-graph.svg" width="100%" alt="Gráfico de atividade de Pedro Joaquim" />
