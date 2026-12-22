@@ -35,7 +35,7 @@ Sempre buscando aprender algo novo.
 <h2 align="center">💻 Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,nodejs,mysql,git,github,vscode,vercel&amp;theme=dark&amp;perline=6" alt="HTML, CSS, JavaScript, React, Vite, Node.js, MySQL, Git, GitHub, VS Code e Vercel" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,mysql,git,github,vscode,vercel&amp;theme=dark&amp;perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Node.js, MySQL, Git, GitHub, VS Code e Vercel" />
 </p>
 
 <p align="center">React Native · Expo · REST APIs</p>
