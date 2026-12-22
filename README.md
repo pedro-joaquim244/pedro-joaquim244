@@ -56,7 +56,6 @@ Contribuições em projetos de outros desenvolvedores, com foco em frontend, bac
 | [BluePrint](https://github.com/7-Blocks/BluePrint) | [#46](https://github.com/7-Blocks/BluePrint/pull/46) · Redesign responsivo e acessível do rodapé com Next.js e TypeScript | ✅ Merged |
 | [Piou Vision](https://github.com/vampIgor/piou-vision) | [#13](https://github.com/vampIgor/piou-vision/pull/13) · Instruções de envio de imagens adaptadas a dispositivos móveis | ✅ Merged |
 | [Piou Vision](https://github.com/vampIgor/piou-vision) | [#15](https://github.com/vampIgor/piou-vision/pull/15) · Internacionalização (i18n) e interface em inglês com React | ✅ Merged |
-| [Monitor SEFAZ](https://github.com/felipesauer/monitor-sefaz) | [#309](https://github.com/felipesauer/monitor-sefaz/pull/309) · Tratamento de certificados A1 ausentes ou inválidos em API Node.js/TypeScript, com cinco novos testes Vitest | 🟡 Em revisão |
 
 <p align="center">
   <a href="https://github.com/pulls?q=is%3Apr+author%3Apedro-joaquim244">Ver todas as minhas Pull Requests</a>
