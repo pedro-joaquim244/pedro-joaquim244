@@ -59,12 +59,15 @@ Contribuições em projetos de outros desenvolvedores, com foco em frontend, bac
 | [Monitor SEFAZ](https://github.com/felipesauer/monitor-sefaz) | [#309](https://github.com/felipesauer/monitor-sefaz/pull/309) · Correção do tratamento de certificados digitais A1 na API com TypeScript e testes automatizados | Merged |
 | [Monitor SEFAZ](https://github.com/felipesauer/monitor-sefaz) | [#314](https://github.com/felipesauer/monitor-sefaz/pull/314) · Correção das dependências do monorepo no Docker, versão do pnpm e integração do dashboard com a API local | Merged |
 | [Segue Mixer](https://github.com/clean09/segue-mixer) | [#19](https://github.com/clean09/segue-mixer/pull/19) · Correção das mensagens de erro para áudios curtos e arquivos inválidos com JavaScript e validação no navegador | Merged |
+| [OpenStudy](https://github.com/Ethdia27/OpenStudy) | [#16](https://github.com/Ethdia27/OpenStudy/pull/16) · Exportação de relatórios de desempenho em JSON, com testes Playwright | Merged |
+| [Req Trace](https://github.com/Bilex95/req-trace) | [#2](https://github.com/Bilex95/req-trace/pull/2) · Suporte a múltiplos relatórios JUnit XML na CLI com Node.js e testes automatizados | Merged |
+| [Cert Buddy](https://github.com/melshae2/cert-buddy) | [#14](https://github.com/melshae2/cert-buddy/pull/14) · Mesclagem de questões duplicadas na importação JSON, preservando histórico e notas, com testes de regressão | Merged |
 
 <p align="center">
   <a href="https://github.com/pulls?q=is%3Apr+author%3Apedro-joaquim244">Ver todas as minhas Pull Requests</a>
 </p>
 
-<p align="center"><sub>Status conferidos em 22/12/2026.</sub></p>
+<p align="center"><sub>Status conferidos em 23/12/2026.</sub></p>
 
 <h2 align="center">GitHub Stats</h2>
 
