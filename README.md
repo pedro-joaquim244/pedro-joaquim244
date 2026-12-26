@@ -35,10 +35,12 @@ Sempre buscando aprender algo novo.
 <h2 align="center">Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,react,vite,nodejs,mysql,docker,git,github,vscode,vercel&amp;theme=dark&amp;perline=6" alt="HTML, CSS, JavaScript, TypeScript, PHP, React, Vite, Node.js, MySQL, Docker, Git, GitHub, VS Code e Vercel" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,react,vite,nodejs,mysql,docker,git,github&amp;theme=dark&amp;perline=6" alt="HTML, CSS, JavaScript, TypeScript, PHP, React, Vite, Node.js, MySQL, Docker, Git e GitHub" />
 </p>
 
-<p align="center">React Native · Expo · REST APIs</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,vercel&amp;theme=dark" width="104" alt="VS Code e Vercel" />&nbsp;<img src="./assets/mobile-api.svg" width="160" alt="React Native, Expo e REST APIs" title="React Native · Expo · REST APIs" />
+</p>
 
 <h2 align="center">Projetos online</h2>
 
