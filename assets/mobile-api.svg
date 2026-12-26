@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="48" viewBox="0 0 160 48">
+  <g fill="#242938">
+    <rect width="48" height="48" rx="11"/>
+    <rect x="56" width="48" height="48" rx="11"/>
+    <rect x="112" width="48" height="48" rx="11"/>
+  </g>
+  <g transform="translate(24 24)">
+    <title>React Native</title>
+    <g fill="none" stroke="#61dafb" stroke-width="1.7">
+      <ellipse rx="20" ry="7.6"/>
+      <ellipse rx="20" ry="7.6" transform="rotate(60)"/>
+      <ellipse rx="20" ry="7.6" transform="rotate(-60)"/>
+    </g>
+    <rect x="-4" y="-6" width="8" height="12" rx="1.7" fill="#61dafb"/>
+    <circle cy="3.8" r="1" fill="#242938"/>
+  </g>
+  <g fill="white" transform="translate(80 24)">
+    <title>Expo</title>
+    <path d="M-17 10Q-18 9-17 7L-5-13Q-4-15 0-15T5-13L17 7Q18 9 17 10L14 14Q13 15 12 13L2-3Q0-6-2-3L-12 13Q-13 15-14 14Z"/>
+  </g>
+  <g transform="translate(136 24)" fill="none" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <title>REST APIs</title>
+    <path stroke="#67e8f9" d="M-10-7Q0-20 14-7M14-14V-7H7"/>
+    <path stroke="#86efac" d="M10 7Q0 20-14 7M-14 14V7H-7"/>
+    <path stroke="white" stroke-width="2" d="M-11 4L-8-4L-5 4M-10 1H-6M-1 4V-4H2A2.5 2.5 0 0 1 2 1H-1M8-4H12M10-4V4M8 4H12"/>
+  </g>
+</svg>
